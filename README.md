@@ -1,10 +1,27 @@
-- 👋 Hi, I’m @Baqboi
-- 👀 I’m interested in coding/programming ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me https://icq.com/invite/baqboi ...
-
-<!---
-Baqboi/Baqboi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+nightmarket/
+├── .htaccess
+├── README.md
+├── assets/style.css
+├── config/
+│   ├── config.php
+│   └── bootstrap.php
+├── includes/
+│   ├── db.php
+│   ├── functions.php
+│   ├── auth.php
+│   ├── bitcoin.php
+│   ├── header.php
+│   └── footer.php
+├── install/
+│   ├── schema.sql
+│   └── seed.sql
+├── public/
+│   ├── index.php  listing.php  seller.php
+│   ├── login.php  register.php
+│   ├── cart.php  checkout.php  order.php  account.php
+├── seller/
+│   ├── register.php  dashboard.php  listings.php
+├── admin/
+│   ├── index.php  sellers.php  listings.php  orders.php  settings.php  ledger.php
+├── cron/settle.php
+└── storage/{ids,images,logs}
